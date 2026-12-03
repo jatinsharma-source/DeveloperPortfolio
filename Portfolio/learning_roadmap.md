@@ -28,8 +28,9 @@ real data-driven work — analysing datasets, building ML models and presenting 
 
 - **University subjects:** CSE103 Computer Fundamentals & Career Pathways, Programming in C, Digital Logic, Engineering Mathematics-I, Communication Skills.
 - **Core skills:** Python basics, Linux terminal, Git/GitHub, binary number systems.
-- **Projects:** CSE103 Lab Portfolio, GitHub profile README.
-- **Certifications:** HackerRank Python (Basic) — attempt before Semester 2.
+- **Projects:** CSE103 Lab Portfolio, GitHub profile README, and the **DeveloperPortfolio capstone** (this repository) — Linux system documentation, Bash automation scripts, a REST API client, a technical resume, this roadmap and a GitHub Pages portfolio website.
+- **Milestone:** the capstone and this roadmap are the Semester 1 evidence that the foundations above were actually applied, not just read.
+- **Certifications:** HackerRank Python (Basic) — required target, to be earned before the end of Semester 2.
 - **Platforms:** HackerRank (30+ problems), freeCodeCamp intro LABs.
 - **Weekly habit:** 2–3 hours of self-study beyond scheduled lab hours.
 
@@ -38,7 +39,7 @@ real data-driven work — analysing datasets, building ML models and presenting 
 - **University subjects:** Data Structures using C++, Database Management Systems, Probability & Statistics, Digital Logic Design, Mathematics-II.
 - **Core skills:** Arrays, linked lists, stacks, queues, trees; Python OOP (classes, inheritance, file I/O); C++ basics.
 - **Projects:** DSA Implementation Repository — at least 5 data structures from scratch with README.
-- **Certifications:** NPTEL "Introduction to Programming in Python" (if offered).
+- **Certification (planned, before the end of Semester 2):** **HackerRank Python (Basic)** — target exam date February 2027; NPTEL "Introduction to Programming in Python" is the backup option if the HackerRank test is unavailable.
 - **Platforms:** LeetCode Easy (50 problems target), GeeksForGeeks DSA track.
 
 ## Semester 3 — Intermediate
