@@ -1,0 +1,25 @@
+Backup script test log
+Author: Jatin Sharma (2601060093)
+Captured: 2026-12-03 10:16:10 IST
+
+### Test 1: no argument (should print usage and exit 1)
+$ ./ShellScripts/backup.sh
+Usage: ./backup.sh <folder>
+[exit code: 1]
+
+### Test 2: folder does not exist (should print error and exit 1)
+$ ./ShellScripts/backup.sh /tmp/this-folder-does-not-exist
+Error: the folder '/tmp/this-folder-does-not-exist' does not exist.
+[exit code: 1]
+
+### Test 3: valid folder (should create archive and exit 0)
+$ ./ShellScripts/backup.sh ~/DeveloperPortfolio
+Backup created successfully.
+Folder : /var/home/Jatin/DeveloperPortfolio
+File   : backup_2026-12-03_10-16-10.tar.gz
+Path   : /var/home/Jatin/DeveloperPortfolio_Backups/backup_2026-12-03_10-16-10.tar.gz
+Size   : 44K
+[exit code: 0]
+
+### backup.log contents
+2026-12-03 10:16:11 | SUCCESS | /var/home/Jatin/DeveloperPortfolio -> /var/home/Jatin/DeveloperPortfolio_Backups/backup_2026-12-03_10-16-10.tar.gz (44K)

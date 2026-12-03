@@ -1,0 +1,31 @@
+============================================================
+                 SYSTEM INFORMATION REPORT
+============================================================
+Name        : Jatin Sharma
+Roll No     : 2601060093
+Hostname    : bazzite
+Generated   : Thursday, 03 December 2026 at 10:16:04 IST
+------------------------------------------------------------
+
+CPU INFORMATION
+------------------------------------------------------------
+CPU Model       : 13th Gen Intel(R) Core(TM) i5-13450HX
+Logical CPUs    : 16
+Physical cores  : 10
+
+MEMORY INFORMATION
+------------------------------------------------------------
+Total memory    : 15Gi
+Used memory     : 6.5Gi
+Available memory: 8.8Gi
+
+TOP 3 PROCESSES BY CPU USAGE
+------------------------------------------------------------
+PID      USER           %CPU   %MEM  COMMAND
+12880    Jatin_S+       13.1    4.4  /app/lib/firefox/firefox-bin
+3286     Jatin_S+       12.8    2.4  /usr/bin/kwin_wayland
+12559    Jatin_S+       11.7    3.4  /app/lib/firefox/firefox
+
+------------------------------------------------------------
+Report generated successfully.
+------------------------------------------------------------
