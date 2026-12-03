@@ -1,0 +1,100 @@
+DeveloperPortfolio — Linux Command Outputs
+Author: Jatin Sharma (Roll No 2601060093)
+Captured: 2026-12-03 10:13:45 IST
+Host: bazzite
+
+============================================================
+### Command: ls -la ~
+============================================================
+total 88
+drwx------. 1 Jatin_Sharma Jatin_Sharma   832 Dec  3 10:13 .
+drwxr-xr-x. 1 root         root            46 Nov 15 17:20 ..
+-rw-------. 1 Jatin_Sharma Jatin_Sharma 23702 Dec  3 09:50 .bash_history
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma    18 Nov  9 17:53 .bash_logout
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma   144 Nov 24 22:24 .bash_profile
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma   663 Nov 24 22:24 .bashrc
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma     0 Nov 15 17:29 .bashrc.save
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma  1620 Dec  3 09:33 .cache
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    84 Nov 20 20:46 .claude
+-rw-------. 1 Jatin_Sharma Jatin_Sharma  1079 Nov 20 20:37 .claude.json
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma   756 Dec  1 13:55 .codex
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma  1748 Dec  3 09:59 .config
+drwx------. 1 Jatin_Sharma Jatin_Sharma    68 Dec  1 22:51 .copilot
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     8 Nov 15 11:06 cse103_lab
+drwx------. 1 Jatin_Sharma Jatin_Sharma    22 Nov  9 18:13 .dbus
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    20 Nov  9 18:01 Desktop
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma   236 Dec  3 10:13 DeveloperPortfolio
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    58 Dec  1 13:00 Documents
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    12 Nov  9 21:02 .dotnet
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma  1194 Dec  3 09:47 Downloads
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma    79 Nov 16 23:12 error.c
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma    21 Nov 16 23:03 error.py
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma   339 Dec  3 09:18 .gtkrc-2.0
+drwx------. 1 Jatin_Sharma Jatin_Sharma     0 Nov  9 18:13 .gvfs
+drwx------. 1 Jatin_Sharma Jatin_Sharma    50 Nov 23 09:56 .homebrew
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma     0 Nov 18 23:28 Homebrew
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    26 Nov 20 20:36 .local
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     6 Dec  1 15:07 .mozilla
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    18 Nov 12 20:01 Music
+drwx------. 1 Jatin_Sharma Jatin_Sharma    24 Nov 20 15:02 .nv
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma   480 Nov 18 11:54 .nvidia-settings-rc
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     6 Nov 21 18:06 .opencode
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    40 Dec  1 14:47 Pictures
+drwx------. 1 Jatin_Sharma Jatin_Sharma    10 Nov 12 17:22 .pki
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma     0 Nov 24 22:24 .profile
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     0 Nov 18 23:06 Projects
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     0 Nov  9 18:01 Public
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma   284 Nov 21 20:49 q4.2_technical_resume
+-rwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma 12520 Nov 16 22:57 sample
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma    80 Nov 16 22:55 sample.c
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma    23 Nov 16 23:00 sample.py
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma   190 Dec  2 11:16 .steam
+lrwxrwxrwx. 1 Jatin_Sharma Jatin_Sharma    31 Nov 12 17:03 .steampath -> /home/JOYBOY/.steam/sdk32/steam
+lrwxrwxrwx. 1 Jatin_Sharma Jatin_Sharma    29 Nov 12 17:03 .steampid -> /home/JOYBOY/.steam/steam.pid
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     0 Nov  9 18:01 Templates
+-rw-r--r--. 1 Jatin_Sharma Jatin_Sharma     0 Nov 18 23:28 Updating
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma     6 Nov  9 17:53 .var
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    20 Dec  1 22:26 Videos
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    50 Dec  2 09:01 .vscode
+drwxr-xr-x. 1 Jatin_Sharma Jatin_Sharma    26 Nov  9 18:24 .vscode-shared
+
+============================================================
+### Command: ps aux | head -10
+============================================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  37528 22696 ?        Ss   09:18   0:05 /usr/lib/systemd/systemd --switched-root --system --deserialize=62 rhgb
+root           2  0.0  0.0      0     0 ?        S    09:18   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    09:18   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   09:18   0:00 [kworker/0:0H-kblockd]
+
+============================================================
+### Command: df -h
+============================================================
+Filesystem      Size  Used Avail Use% Mounted on
+composefs        44M   44M     0 100% /
+/dev/nvme0n1p6  149G   40G  107G  28% /etc
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           7.7G   96K  7.7G   1% /dev/shm
+efivarfs        268K  173K   91K  66% /sys/firmware/efi/efivars
+tmpfs           3.1G  2.6M  3.1G   1% /run
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.7G   22M  7.7G   1% /tmp
+/dev/nvme0n1p6  149G   40G  107G  28% /var
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p6  149G   40G  107G  28% /var/home
+/dev/nvme0n1p5  2.0G  244M  1.6G  14% /boot
+/dev/nvme0n1p1  446M   57M  390M  13% /boot/efi
+tmpfs           1.6G  8.1M  1.6G   1% /run/user/1000
+/dev/nvme0n1p3  802G  103G  699G  13% /run/media/Jatin_Sharma/Windows-SSD
+
+============================================================
+### Command: free -h
+============================================================
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       6.5Gi       186Mi       1.0Gi       9.9Gi       8.8Gi
+Swap:          7.7Gi          0B       7.7Gi
