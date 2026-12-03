@@ -229,7 +229,8 @@ subjects, skills, projects, certifications and platforms for each semester.
 
 Profile screenshots are included as page renders of the submitted Lab 4 reports in
 [`Screenshots/lab_pdfs/`](Screenshots/lab_pdfs) (see
-`LAB4_Q4_1_page1.jpg` and `LAB4_Q4_5_page1.jpg`).
+`LAB4_Q4_1_page1.jpg`, `LAB4_Q4_1_page2_linkedin.jpg` and
+`LAB4_Q4_5_page1.jpg`).
 
 ### Portfolio website — [`index.html`](index.html)
 
@@ -253,6 +254,7 @@ resume PDF and the learning roadmap, and is deployed with GitHub Pages:
 | [`backup_demo.png`](Screenshots/backup_demo.png) | `backup.sh` usage error, missing-folder error and successful archive |
 | [`api_terminal.png`](Screenshots/api_terminal.png) | `curl`, `jq`, HTTP 404 test and the Python client |
 | [`resume_preview.png`](Screenshots/resume_preview.png) | Page 1 of `Portfolio/resume.pdf` |
+| [`website_preview.png`](Screenshots/website_preview.png) | Rendered preview of the deployed homepage |
 
 ### Original Windows screenshots — [`Screenshots/raw/`](Screenshots/raw)
 
@@ -329,6 +331,7 @@ docs: add technical resume PDF
 docs: add personalised learning roadmap
 feat: add GitHub Pages portfolio website
 docs: add screenshots and rewrite README
+docs: add website preview screenshot
 ```
 
 ---
