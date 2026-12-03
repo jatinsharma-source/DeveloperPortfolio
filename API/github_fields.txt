@@ -1,0 +1,6 @@
+{
+  "name": "JATIN SHARMA",
+  "repos": 5,
+  "followers": 0,
+  "joined": "2026-11-06T07:21:38Z"
+}

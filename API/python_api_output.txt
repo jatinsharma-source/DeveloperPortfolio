@@ -1,0 +1,23 @@
+==============================================================
+ REST API CLIENT — GitHub profile and JSONPlaceholder posts
+==============================================================
+
+GET https://api.github.com/users/jatinsharma-source
+HTTP status: 200
+Name      : JATIN SHARMA
+Username  : jatinsharma-source
+Repos     : 5
+Followers : 0
+Joined    : 2026-11-06T07:21:38Z
+Profile   : https://github.com/jatinsharma-source
+
+GET https://jsonplaceholder.typicode.com/posts
+HTTP status: 200
+Posts returned: 100
+First post id : 1
+First post    : sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+
+GET https://api.github.com/users/this-user-does-not-exist-xyz123
+HTTP status: 404 (404 means the resource was not found)
+
+API client finished successfully.

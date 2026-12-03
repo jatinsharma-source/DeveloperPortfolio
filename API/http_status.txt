@@ -1,0 +1,10 @@
+HTTP status codes observed — 2026-12-03 10:16:39 IST
+
+1. GET https://api.github.com/users/jatinsharma-source
+   -> 200 OK
+
+2. GET https://jsonplaceholder.typicode.com/posts
+   -> 200 OK
+
+3. GET https://api.github.com/users/this-user-does-not-exist-xyz123
+   -> 404 Not Found (deliberate test)
