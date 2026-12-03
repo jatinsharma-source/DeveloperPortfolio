@@ -1,0 +1,25 @@
+# Python
+pycache/
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Editors / OS
+.vscode/
+.idea/
+*~
+Thumbs.db
+
+# Local build artefacts
+build/
+dist/
+*.log
