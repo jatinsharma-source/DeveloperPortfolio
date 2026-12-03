@@ -16,7 +16,7 @@ I will walk you through the work I have done in the CSE103 lab course."
 
 - Open GitHub profile: https://github.com/jatinsharma-source
 - Show the profile README: BCA AI & DS, graduation 2029, skills and CSE103 project link.
-- Open https://github.com/jatinsharma-source/developer-portfolio and show `README.md`:
+- Open https://github.com/jatinsharma-source/DeveloperPortfolio and show `README.md`:
   repository index, BCA AI & DS line, roll number, session 2026-2029, skills and links.
 - Mention HackerRank Python (Basic) is in progress; show profile link if available.
 - Briefly show LinkedIn headline and education.
@@ -32,18 +32,22 @@ I will walk you through the work I have done in the CSE103 lab course."
   `chore: update .gitignore with full Python and OS template`.
 
 ### Demo 2 — Shell Script Execution (90 seconds)
-- Navigate to the LAB 2 scripts folder and run `./script6_sysreport.sh`.
-- Explain each section as it prints: CPU info, memory, disk, top processes, uptime.
-- "I wrote this in Bash using `grep`, `awk`, `df`, `free` and `ps`."
+- In `DeveloperPortfolio`, run `./ShellScripts/sysinfo.sh`.
+- Explain each section as it prints: CPU model/cores, memory, top processes.
+- Then run `./ShellScripts/backup.sh ~/DeveloperPortfolio` twice: once with no
+  argument to show the usage error, once with a real folder to show the archive.
+- "I wrote both scripts in Bash using `awk`, `df`, `free`, `ps`, `tar` and `date`,
+  with argument validation and a timestamped log."
 
 ### Demo 3 — API Interaction (60 seconds)
-- Run: `curl https://api.github.com/users/jatinsharma-source | jq '.name, .public_repos'`
+- Run: `curl -s https://api.github.com/users/jatinsharma-source | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'`
 - "curl sends an HTTP GET request to the GitHub REST API; jq extracts fields from the JSON.
   This is how modern apps talk to backend services."
+- Then run `python3 API/github_api.py` and show the same data plus the deliberate 404 test.
 
 ## [6:00 – 8:00] Learning Roadmap & Goals
 
-- Open `LEARNING_ROADMAP.md` on GitHub (rendered view).
+- Open `Portfolio/learning_roadmap.md` on GitHub (rendered view).
 - Walk through semesters briefly: Sem 1 foundations, Sem 2 DSA/OOP, Sem 3 databases and web,
   Sem 4 AI/ML basics, Sem 5 specialisation, Sem 6 industry ready.
 - State chosen track: **Track B — Data Science & AI / ML**, because the programme is BCA AI & DS.
@@ -54,7 +58,7 @@ I will walk you through the work I have done in the CSE103 lab course."
 
 ## [8:00 – 9:00] Portfolio Website
 
-- Open https://jatinsharma-source.github.io/developer-portfolio
+- Open https://jatinsharma-source.github.io/DeveloperPortfolio/
 - Show About, project cards, skills table, certifications, roadmap link and contact section.
 - "I built this with plain HTML and CSS and deployed it for free using GitHub Pages."
 
@@ -78,10 +82,12 @@ I will walk you through the work I have done in the CSE103 lab course."
 | Repository has src/, tests/, docs/ structure | Done |
 | README.md has badges, skills table and working links | Done |
 | Shell scripts saved in repo and run without errors | Verify |
-| Resume PDF uploaded as my_resume_v1.pdf | Pending |
-| LEARNING_ROADMAP.md committed | Done |
+
+| Portfolio/learning_roadmap.md committed | Done |
+| Resume PDF committed at Portfolio/resume.pdf | Done |
+| Required folders Linux/, ShellScripts/, API/, Portfolio/, Screenshots/ present | Done |
 | PROGRESS.md committed with platform URLs | Done |
-| GitHub Pages website live at github.io URL | Pending — enable in Settings → Pages |
+| GitHub Pages website live at github.io URL | Done |
 | LinkedIn profile has photo, headline and education | Verify |
 | HackerRank and LeetCode profiles created | Done |
 | Presentation practised at least twice with timer | Pending |
@@ -91,7 +97,7 @@ I will walk you through the work I have done in the CSE103 lab course."
 
 1. GitHub profile
 2. cse103-lab-LAB3 repository
-3. developer-portfolio → LEARNING_ROADMAP.md
+3. DeveloperPortfolio → Portfolio/learning_roadmap.md
 4. Live GitHub Pages website
 5. LinkedIn profile
 
